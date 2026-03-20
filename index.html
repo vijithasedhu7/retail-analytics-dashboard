@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Retail Analytics Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/papaparse@5.3.2/papaparse.min.js"></script>
+</head>
+
+<body>
+
+<h1>📊 Retail Analytics Dashboard</h1>
+
+<div class="filters">
+  <input type="file" id="fileInput">
+
+  <select id="categoryFilter">
+    <option value="">All Categories</option>
+  </select>
+
+  <input type="date" id="startDate">
+  <input type="date" id="endDate">
+
+  <button onclick="downloadReport()">Download</button>
+</div>
+
+<div class="kpi">
+  <div class="card">
+    <h3>Total Sales</h3>
+    <p id="totalSales">0</p>
+  </div>
+
+  <div class="card">
+    <h3>Average Sales</h3>
+    <p id="avgSales">0</p>
+  </div>
+</div>
+
+<div class="charts">
+  <canvas id="salesChart"></canvas>
+  <canvas id="categoryChart"></canvas>
+  <canvas id="forecastChart"></canvas>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
